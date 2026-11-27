@@ -1,0 +1,5 @@
+# Local preview / QA artifacts
+_qa/
+.edge-profile*/
+.DS_Store
+Thumbs.db
