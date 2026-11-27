@@ -2,6 +2,13 @@
 
 一个纯静态、零依赖的生日纪念网站，用你们从阜安中学到青岛、泰山、淄博、上海的故事做成的一封数字长信。
 
+## 在线访问
+
+- 网站：[https://zzzmmmm777.github.io/shanhai-19-birthday/](https://zzzmmmm777.github.io/shanhai-19-birthday/)
+- GitHub 仓库：[https://github.com/zzzmmmm777/shanhai-19-birthday](https://github.com/zzzmmmm777/shanhai-19-birthday)
+
+如果 `github.io` 在你所在网络无法直接打开，可以使用代理访问，或下载 ZIP 后本地双击 `index.html` 观看。
+
 ## 怎么打开
 
 最简单：直接双击 **index.html**。
